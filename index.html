@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Crafted Stories | Interactive Indian Handicrafts</title>
+    <!-- Google Fonts for elegant typography -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Lora:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav id="navbar">
+        <div class="logo">Crafted Stories</div>
+        <ul class="nav-links">
+            <li><a href="#featured" class="nav-link">Crafts</a></li>
+            <li><a href="#storytelling" class="nav-link">Story</a></li>
+            <li><a href="#importance" class="nav-link">Heritage</a></li>
+            <li><a href="#india-map" class="nav-link">Regions</a></li>
+            <li><a href="#gallery" class="nav-link">Gallery</a></li>
+            <li><a href="#video-showcase" class="nav-link">Process</a></li>
+            <li><a href="#about" class="nav-link">About</a></li>
+            <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- Hero Section -->
+    <header id="hero" class="section-tracker" data-id="hero">
+        <div class="video-container">
+            <video autoplay loop muted playsinline class="hero-video" id="heroVideo">
+                <source src="videos/video1.mp4" type="video/mp4">
+            </video>
+            <div class="hero-overlay"></div>
+        </div>
+        <div class="hero-content fade-in-up">
+            <h1>Crafted Stories</h1>
+            <p>Weaving the rich heritage and vibrant traditions of Indian handmade arts.</p>
+            <a href="#featured" class="scroll-btn">Discover the Art &#x2193;</a>
+        </div>
+        <!-- Hero Play/Pause Toggle -->
+        <button class="video-control-btn play-pause-btn" data-target="heroVideo">
+            <span class="pause-icon">||</span>
+            <span class="play-icon hidden">&#x25B6;</span>
+        </button>
+    </header>
+
+    <!-- Featured Crafts (Story Section) -->
+    <section id="featured" class="section section-tracker patterned-bg">
+        <div class="container">
+            <h2 class="section-title reveal">Timeless Treasures</h2>
+            <div class="grid cards-grid">
+                <!-- Card 1 -->
+                <div class="card reveal card-stagger">
+                    <div class="card-img-wrapper">
+                        <img src="images/image1.jpg" alt="Terracotta">
+                        <div class="img-overlay">
+                            <span class="craft-name">Terracotta</span>
+                            <span class="craft-region">Rajasthan</span>
+                        </div>
+                    </div>
+                    <div class="card-body">
+                        <h3>Terracotta Elegance</h3>
+                        <p class="region">Rajasthan</p>
+                        <div class="story-wrapper">
+                            <p class="story-preview">Born from the earth, shaped by hands. Terracotta pottery carries the soul of the desert, baked under the relentless sun.</p>
+                            <p class="story-full hidden"> These ancient vessels were traditionally used to store water, keeping it cool through evaporation. Today, the craft has evolved into intricate decorative art, yet still utilizing the timeless wheel-throwing and open firing techniques passed down for centuries.</p>
+                        </div>
+                        <button class="read-more-toggle">Read More...</button>
+                    </div>
+                </div>
+                <!-- Card 2 -->
+                <div class="card reveal card-stagger">
+                    <div class="card-img-wrapper">
+                        <img src="images/image2.jpg" alt="Pashmina">
+                        <div class="img-overlay">
+                            <span class="craft-name">Pashmina</span>
+                            <span class="craft-region">Kashmir</span>
+                        </div>
+                    </div>
+                    <div class="card-body">
+                        <h3>Pashmina Weaves</h3>
+                        <p class="region">Kashmir</p>
+                        <div class="story-wrapper">
+                            <p class="story-preview">Spun from the finest wool in the freezing valleys, Pashmina represents royalty and warmth, with complex motifs.</p>
+                            <p class="story-full hidden"> Genuine Pashmina is meticulously hand-spun and hand-woven, a process that can take months for a single shawl. The intricate "Kani" weaves often depict the Chinar leaf and vibrant floral patterns, a woven testament to the breathtaking beauty of the Kashmiri landscape.</p>
+                        </div>
+                        <button class="read-more-toggle">Read More...</button>
+                    </div>
+                </div>
+                <!-- Card 3 -->
+                <div class="card reveal card-stagger">
+                    <div class="card-img-wrapper">
+                        <img src="images/image3.jpg" alt="Brass Mastery">
+                        <div class="img-overlay">
+                            <span class="craft-name">Brass Decor</span>
+                            <span class="craft-region">Uttar Pradesh</span>
+                        </div>
+                    </div>
+                    <div class="card-body">
+                        <h3>Brass Mastery</h3>
+                        <p class="region">Uttar Pradesh</p>
+                        <div class="story-wrapper">
+                            <p class="story-preview">Forged in fire and detailed with precision. Moradabad's brasswork reflects the celestial glow, mastering the metal.</p>
+                            <p class="story-full hidden"> Known as the "Brass City," artisans here use a sand-casting method followed by meticulous hand-engraving. Patterns often feature elaborate arabesques and geometric symphonies that echo incredible architectural heritage, bridging utility with divine art.</p>
+                        </div>
+                        <button class="read-more-toggle">Read More...</button>
+                    </div>
+                </div>
+                <!-- Card 4 -->
+                <div class="card reveal card-stagger">
+                    <div class="card-img-wrapper">
+                        <img src="images/image4.jpg" alt="Blue Pottery">
+                        <div class="img-overlay">
+                            <span class="craft-name">Blue Pottery</span>
+                            <span class="craft-region">Jaipur</span>
+                        </div>
+                    </div>
+                    <div class="card-body">
+                        <h3>Blue Pottery</h3>
+                        <p class="region">Jaipur</p>
+                        <div class="story-wrapper">
+                            <p class="story-preview">Vibrant cobalt blues and striking motifs. Jaipur's famous blue pottery brings life to any space without using clay.</p>
+                            <p class="story-full hidden"> Made from a unique dough of quartz stone powder, powdered glass, and Multani Mitti (fuller's earth), this craft never uses clay. The vivid blue dye is derived from cobalt oxide, resulting in mesmerizing floral and animal geometric designs.</p>
+                        </div>
+                        <button class="read-more-toggle">Read More...</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Cultural Storytelling Section (With subtle video bg) -->
+    <section id="storytelling" class="section section-tracker relative-overflow">
+        <!-- New Background Video -->
+        <div class="video-container dim-overlay">
+            <video autoplay loop muted playsinline class="bg-video">
+                <source src="videos/video5 (2).mp4" type="video/mp4">
+            </video>
+        </div>
+        
+        <div class="container storytelling-flex content-on-top">
+            <div class="storytelling-text text-light reveal left-fade">
+                <h2 class="section-title text-left text-light">The Threads of Tradition</h2>
+                <div class="text-card-dark">
+                    <p>Every piece of Indian handicraft is more than just an object; it is a repository of a thousand-year-old lineage. Colors derived from nature—turmeric, indigo, madder root—infuse life into fabrics and canvas.</p>
+                    <p>From the elaborate wood carvings of the South to the delicate silver filigree of the East, crafts signify the harmony between nature and human imagination. Knowledge is passed down silently from master artisans to their apprentices, keeping the heartbeat of ancient India alive in the modern world.</p>
+                </div>
+            </div>
+            <div class="storytelling-images reveal right-fade">
+                <div class="img-stack interactive-stack">
+                    <img src="images/image5.jpg" class="stack-img main-img" alt="Craft Detail" tabindex="0">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Image Importance Section (Alternating) -->
+    <section id="importance" class="section section-tracker">
+        <div class="container">
+            <h2 class="section-title reveal">Symbolism In Every Stroke</h2>
+            
+            <div class="alt-row reveal stagger-alt">
+                <div class="alt-img hover-zoom">
+                    <img src="images/image6.jpg" alt="Symbolic Craft" tabindex="0">
+                    <div class="hover-text">Purity • Rebirth</div>
+                </div>
+                <div class="alt-text">
+                    <h3>The Lotus Motif</h3>
+                    <p>Woven into silk, carved into stone, and painted onto canvases. The lotus is a profound symbol of purity and rebirth in Indian culture, representing the divine beauty that emerges untainted from the mud.</p>
+                </div>
+            </div>
+
+            <div class="alt-row reverse reveal stagger-alt">
+                <div class="alt-img hover-zoom">
+                    <img src="images/image7.jpg" alt="Historic Craft" tabindex="0">
+                    <div class="hover-text">Fertility • Abundance</div>
+                </div>
+                <div class="alt-text">
+                    <h3>The Paisley Pattern (Ambi)</h3>
+                    <p>Originating in Kashmir, the mango-shaped motif known as the 'ambi' symbolizes fertility and abundance. It has traveled across continents, yet its roots remain deeply anchored in the looms of Indian weavers.</p>
+                </div>
+            </div>
+            
+            <div class="alt-row reveal stagger-alt">
+                <div class="alt-img hover-zoom">
+                    <img src="images/image8.jpg" alt="Historic Craft" tabindex="0">
+                    <div class="hover-text">Harmony • Myth</div>
+                </div>
+                <div class="alt-text">
+                    <h3>Madhubani Elegance</h3>
+                    <p>Originating from Bihar, these intricate geometric paintings use natural dyes and pigments to tell mythical stories, celebrating the cycle of nature and birth. Once drawn on mud walls, it's now a globally celebrated art form.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Interactive Media Gallery Section -->
+    <section id="gallery" class="section section-tracker solid-bg">
+        <div class="container">
+            <h2 class="section-title reveal text-light">Visual Heritage</h2>
+            <p class="section-subtitle text-light reveal">Click any item to expand our curated gallery of arts</p>
+            
+            <div class="masonry-grid reveal">
+                <!-- Gallery Item 1 -->
+                <div class="gallery-item" data-type="image" data-src="images/image9.jpg">
+                    <img src="images/image9.jpg" alt="Gallery Image">
+                    <div class="gallery-overlay"><span class="expand-icon">⛶</span></div>
+                </div>
+                <!-- Gallery Item 2 -->
+                <div class="gallery-item" data-type="image" data-src="images/image10.jpg">
+                    <img src="images/image10.jpg" alt="Gallery Image">
+                    <div class="gallery-overlay"><span class="expand-icon">⛶</span></div>
+                </div>
+                <!-- Gallery Item 3: Video -->
+                <div class="gallery-item gallery-video-item" data-type="video" data-src="videos/video6.mp4">
+                    <video autoplay muted loop playsinline>
+                        <source src="videos/video6.mp4" type="video/mp4">
+                    </video>
+                    <div class="gallery-overlay"><span class="expand-icon">▶</span></div>
+                </div>
+                <!-- Gallery Item 4 -->
+                <div class="gallery-item" data-type="image" data-src="images/image11.jpg">
+                    <img src="images/image11.jpg" alt="Gallery Image">
+                    <div class="gallery-overlay"><span class="expand-icon">⛶</span></div>
+                </div>
+                <!-- Gallery Item 5 -->
+                <div class="gallery-item" data-type="image" data-src="images/image12.jpg">
+                    <img src="images/image12.jpg" alt="Gallery Image">
+                    <div class="gallery-overlay"><span class="expand-icon">⛶</span></div>
+                </div>
+                <!-- Gallery Item 6 -->
+                <div class="gallery-item" data-type="image" data-src="images/image13.jpg">
+                    <img src="images/image13.jpg" alt="Gallery Image">
+                    <div class="gallery-overlay"><span class="expand-icon">⛶</span></div>
+                </div>
+                <!-- Gallery Item 7 -->
+                <div class="gallery-item" data-type="image" data-src="images/image14.jpg">
+                    <img src="images/image14.jpg" alt="Gallery Image">
+                    <div class="gallery-overlay"><span class="expand-icon">⛶</span></div>
+                </div>
+                <!-- Gallery Item 8 (New) -->
+                <div class="gallery-item" data-type="image" data-src="images/image15.png">
+                    <img src="images/image15.png" alt="Gallery Image">
+                    <div class="gallery-overlay"><span class="expand-icon">⛶</span></div>
+                </div>
+                <!-- Gallery Item 9 (New) -->
+                <div class="gallery-item" data-type="image" data-src="images/image16.png">
+                    <img src="images/image16.png" alt="Gallery Image">
+                    <div class="gallery-overlay"><span class="expand-icon">⛶</span></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- India Inspired Section (Map/Regions UI) -->
+    <section id="india-map" class="section section-tracker patterned-bg">
+        <div class="container">
+            <h2 class="section-title reveal">A Land of Countless Crafts</h2>
+            <p class="section-subtitle reveal">Hover over regions to explore their signature artistry</p>
+            
+            <div class="regions-grid reveal pulse-container">
+                <div class="region-card" data-region="North">
+                    <div class="region-overlay"></div>
+                    <h3>North</h3>
+                    <div class="region-info">
+                        <p>Kashmiri Carpets, Phulkari, Blue Pottery</p>
+                    </div>
+                </div>
+                <div class="region-card" data-region="South">
+                    <div class="region-overlay"></div>
+                    <h3>South</h3>
+                    <div class="region-info">
+                        <p>Kanjeevaram Silk, Sandalwood Carvings, Bronze Statues</p>
+                    </div>
+                </div>
+                <div class="region-card" data-region="East">
+                    <div class="region-overlay"></div>
+                    <h3>East</h3>
+                    <div class="region-info">
+                        <p>Terracotta Art, Kantha Embroidery, Dhokra Metalwork</p>
+                    </div>
+                </div>
+                <div class="region-card" data-region="West">
+                    <div class="region-overlay"></div>
+                    <h3>West</h3>
+                    <div class="region-info">
+                        <p>Bandhani, Warli Painting, Mirror Work</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Video Showcase Section -->
+    <section id="video-showcase" class="section section-tracker border-top">
+        <div class="container">
+            <h2 class="section-title reveal">The Art in Motion</h2>
+            <div class="video-grid reveal">
+                <!-- Video Item 1 -->
+                <div class="video-item hover-player">
+                    <video autoplay loop muted playsinline>
+                        <source src="videos/video2.mp4" type="video/mp4">
+                    </video>
+                    <div class="video-caption">Weaving Silk Threads</div>
+                    <div class="play-overlay"><span>Exploring Patterns</span></div>
+                </div>
+                <!-- Video Item 2 -->
+                <div class="video-item hover-player">
+                    <video autoplay loop muted playsinline>
+                        <source src="videos/video3.mp4" type="video/mp4">
+                    </video>
+                    <div class="video-caption">Pottery Wheel Grace</div>
+                    <div class="play-overlay"><span>Shaping Earth</span></div>
+                </div>
+                <!-- Video Item 3 (New added) -->
+                <div class="video-item hover-player">
+                    <video autoplay loop muted playsinline>
+                        <source src="videos/video4.mp4" type="video/mp4">
+                    </video>
+                    <div class="video-caption">Wood Carving Details</div>
+                    <div class="play-overlay"><span>Intricate Arts</span></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section section-tracker patterned-bg border-top">
+        <div class="container">
+            <div class="about-content reveal text-center">
+                <h2 class="section-title">Honoring The Artisan</h2>
+                <q class="quote">"The hands of the craftsman are always pure."</q>
+                <div class="about-text-box intro-animation">
+                    <p class="about-text">
+                        For centuries, Indian artisans have dedicated their lives to mastering crafts that honor nature and spirituality. Their skills are not merely jobs, but sacred duties passed through generations. At Constructed Stories, we aim to document, preserve, and celebrate these unwritten scriptures of art. Every thread woven and clay molded is a testament to the resilience of India's vibrant cultural tapestry.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section section-tracker solid-bg border-top">
+        <div class="container contact-container reveal">
+            <h2 class="section-title text-light">Connect with Our Heritage</h2>
+            <p class="text-center text-light">Whether you are a curator, a lover of art, or an artisan yourself, we would love to hear your story.</p>
+            <form class="contact-form" onsubmit="event.preventDefault();">
+                <div class="input-group dark-mode-inputs">
+                    <input type="text" id="name" required placeholder=" " />
+                    <label for="name">Your Name</label>
+                </div>
+                <div class="input-group dark-mode-inputs">
+                    <input type="email" id="email" required placeholder=" " />
+                    <label for="email">Email Address</label>
+                </div>
+                <div class="input-group dark-mode-inputs">
+                    <textarea id="message" required placeholder=" " rows="4"></textarea>
+                    <label for="message">Your Message or Inquiry</label>
+                </div>
+                <!-- Interactive Button -->
+                <div class="btn-container">
+                    <button type="submit" class="submit-btn interactive-btn" onclick="let b=this;b.textContent='Message Sent!';b.classList.add('success');setTimeout(()=>{b.textContent='Send Message';b.classList.remove('success');}, 3000);">
+                        <span>Send Message</span>
+                    </button>
+                </div>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <h2 class="footer-logo">Crafted Stories</h2>
+            <p>&copy; 2026 Crafted Stories. Honoring the handmade legacy of India.</p>
+        </div>
+    </footer>
+
+    <!-- Fullscreen Lightbox Modal -->
+    <div id="lightbox" class="lightbox hidden">
+        <span class="lightbox-close">&times;</span>
+        <button class="lightbox-nav prev">&#10094;</button>
+        <div class="lightbox-content">
+            <!-- Dynamically injected img or video -->
+        </div>
+        <button class="lightbox-nav next">&#10095;</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
